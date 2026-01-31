@@ -22,4 +22,4 @@ The dataset contains country-wise COVID-19 statistics such as:
 - Recovered cases
 - Active cases
 - Weekly changes
-- WHO Regio
+- WHO Region
